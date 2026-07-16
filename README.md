@@ -5,6 +5,8 @@ Runs 100% offline from a single file. No installs, no accounts, no internet — 
 
 *Version 1.1*
 
+Theoretically, you should actually be able to launch the HTML file on any device, and this life counter will still work for you within your devices browser.
+
 ---
 
 ## What's in the folder
