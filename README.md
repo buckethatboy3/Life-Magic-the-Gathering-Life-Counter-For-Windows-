@@ -103,3 +103,5 @@ Tap the small gear on any panel:
 ---
 
 *Lyfe Count keeps score; the topdecks are up to you.*
+![Uploading Screenshot 2026-07-16 151348.png…]()
+<img width="2730" height="1530" alt="Screenshot 2026-07-16 151301" src="https://github.com/user-attachments/assets/5182c448-1382-4339-85cc-f707c6273677" />
